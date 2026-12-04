@@ -1,0 +1,2 @@
+method,embedding,batch_key,domain_key,n_obs,n_batches,n_domains,raw_iLISI,scaled_iLISI,raw_domain_LISI,domain_preservation_LISI,F1LISI,raw_batch_ASW,batch_ASW
+RelSpot,eval_pred,batch_name,Ground Truth,14243,4,7,3.535816373076083,0.8452721243586944,1.3334011605593872,0.9444331399067688,0.8921055577398536,-0.005194693338125944,0.9948053066618741
